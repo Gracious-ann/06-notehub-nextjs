@@ -8,10 +8,8 @@ type PropsError = {
 export default function Error({ error, reset }: PropsError) {
   return (
     <>
-      <p>
-        <p>Could not fetch note details. {error.message}</p>
-        {error.message}
-      </p>
+      <p>Could not fetch note details. {error.message}</p>
+      {error.message}
       <button onClick={reset}>Try again</button>
     </>
   );
